@@ -1,0 +1,330 @@
+# Linux Administration Practical Commands
+
+**By Global SkillTech Pvt. Ltd.**
+
+Welcome to the Linux Administration Practical Commands repository. This project is designed for beginners, IT students, Linux administrators and networking professionals who want to learn Linux commands through practical examples.
+
+## 1. Introduction to Linux
+
+Linux is an open-source operating system widely used in servers, cloud computing, networking and cybersecurity.
+
+Popular Linux distributions:
+- Ubuntu
+- Red Hat Enterprise Linux (RHEL)
+- Debian
+- Fedora
+- Rocky Linux
+
+## 2. Basic Linux Commands
+
+| Command | Description |
+|---|---|
+| `pwd` | Display current directory |
+| `ls` | List files and directories |
+| `ls -l` | Display detailed file information |
+| `cd` | Change directory |
+| `clear` | Clear terminal screen |
+| `whoami` | Display current username |
+| `date` | Display system date |
+| `hostname` | Display system hostname |
+| `uname -a` | Display system information |
+
+## 3. File and Directory Management
+
+```bash
+mkdir test
+touch file.txt
+ls
+cp file.txt backup.txt
+mv file.txt newfile.txt
+cat newfile.txt
+```
+
+Remove an empty directory:
+
+```bash
+rmdir test
+```
+
+Remove a file:
+
+```bash
+rm newfile.txt
+```
+
+**Note:** Be careful with `rm` commands because deleted files may not be recoverable.
+
+## 4. User Management Commands
+
+Create a user:
+
+```bash
+sudo useradd student1
+```
+
+Set user password:
+
+```bash
+sudo passwd student1
+```
+
+Create a group:
+
+```bash
+sudo groupadd linuxgroup
+```
+
+Add user to a group:
+
+```bash
+sudo usermod -aG linuxgroup student1
+```
+
+Display logged-in users:
+
+```bash
+who
+```
+
+## 5. File Permission Commands
+
+Check file permissions:
+
+```bash
+ls -l
+```
+
+Change permissions:
+
+```bash
+chmod 755 file.txt
+```
+
+Change file ownership:
+
+```bash
+sudo chown student1 file.txt
+```
+
+Change group ownership:
+
+```bash
+sudo chgrp linuxgroup file.txt
+```
+
+## 6. Linux Networking Commands
+
+Display IP configuration:
+
+```bash
+ip addr
+```
+
+Display routing table:
+
+```bash
+ip route
+```
+
+Check connectivity:
+
+```bash
+ping -c 4 google.com
+```
+
+Display network connections:
+
+```bash
+ss -tuln
+```
+
+Check DNS resolution:
+
+```bash
+nslookup google.com
+```
+
+## 7. Process Management
+
+Display running processes:
+
+```bash
+ps aux
+```
+
+Monitor system processes:
+
+```bash
+top
+```
+
+Display process information:
+
+```bash
+pgrep sshd
+```
+
+Terminate a process by its PID:
+
+```bash
+kill PID
+```
+
+Replace `PID` with the actual process ID.
+
+## 8. Disk Management Commands
+
+Check disk usage:
+
+```bash
+df -h
+```
+
+Check directory size:
+
+```bash
+du -sh /home
+```
+
+Display block devices:
+
+```bash
+lsblk
+```
+
+Check memory usage:
+
+```bash
+free -h
+```
+
+## 9. Package Management
+
+For Ubuntu and Debian:
+
+```bash
+sudo apt update
+sudo apt upgrade
+sudo apt install nginx
+```
+
+For RHEL-based systems using DNF:
+
+```bash
+sudo dnf check-update
+sudo dnf install nginx
+sudo dnf update
+```
+
+## 10. Service Management
+
+Check service status:
+
+```bash
+systemctl status ssh
+```
+
+Start a service:
+
+```bash
+sudo systemctl start ssh
+```
+
+Stop a service:
+
+```bash
+sudo systemctl stop ssh
+```
+
+Enable service at startup:
+
+```bash
+sudo systemctl enable ssh
+```
+
+## 11. System Monitoring
+
+Check system uptime:
+
+```bash
+uptime
+```
+
+Display system information:
+
+```bash
+hostnamectl
+```
+
+View system logs:
+
+```bash
+journalctl -n 50
+```
+
+## 12. Shell Scripting Basics
+
+Create a script:
+
+```bash
+nano hello.sh
+```
+
+Add the following code:
+
+```bash
+#!/bin/bash
+
+echo "Welcome to Linux Administration"
+echo "Learning Linux with Global SkillTech"
+```
+
+Run the script:
+
+```bash
+chmod +x hello.sh
+./hello.sh
+```
+
+## 13. Practical Linux Lab Exercises
+
+1. Create users and groups.
+2. Configure file permissions.
+3. Configure IP addresses.
+4. Install and manage software packages.
+5. Start and stop Linux services.
+6. Monitor CPU and memory usage.
+7. Manage files and directories.
+8. Practice basic shell scripting.
+
+## Learning Objectives
+
+After completing these practical exercises, learners should understand:
+
+- Linux Fundamentals
+- Linux Command Line
+- User and Group Administration
+- File Permissions
+- Linux Networking
+- Process Management
+- Package Management
+- Basic Server Administration
+
+## About Global SkillTech
+
+Global SkillTech Pvt. Ltd. provides professional IT training in:
+
+- Linux Administration
+- CCNA Networking
+- Cyber Security
+- AWS & Azure Cloud Computing
+- Windows Server Administration
+- Python Programming
+
+**Website:** https://globalskilltech.in
+
+**Location:** Laxmi Nagar, Delhi
+
+**Contact:** 8587902800
+
+**Learn Today. Build Your IT Career Tomorrow!**
